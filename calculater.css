@@ -1,0 +1,25 @@
+#calculater {
+    height:500px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+#display{
+    height: 50px;
+    width: 250px;
+    margin: 17px;
+    font-size: 25px;
+}
+.button{
+    height: 50px;
+    width: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 10px;
+    text-align: center;
+    line-height: 50px;
+    display: inline-block;
+    justify-content: center;
+
+}
+    
